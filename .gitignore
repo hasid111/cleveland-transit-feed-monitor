@@ -1,0 +1,26 @@
+# Raw GTFS ZIP archives (do not commit downloaded transit feeds)
+*.zip
+
+# SQLite databases and temporary journals
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local monitor state
+last_good_state.json
+.last_good_state.*.tmp
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
